@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD60A,50:FF5FA2,100:4B6BFF&height=230&section=header&text=PARRISH%20TARAK&fontSize=62&fontColor=000000&fontAlignY=38&desc=Coder%20%E2%80%A2%20Designer%20%E2%80%A2%20Tech%20Enthusiast&descSize=20&descAlignY=60&animation=fadeIn" alt="Parrish Tarak" />
+<img width="100%" src="./assets/banner.svg" alt="Parrish Tarak: Coder, Designer, Tech Enthusiast" />
 
 <a href="https://parrishtarak.vercel.app">
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=20&pause=1000&color=FF5FA2&center=true&vCenter=true&width=700&lines=BCA+(AI+%26+ML)+Student;College+Ambassador+%40+Techfest%2C+IIT+Bombay;Graphic+Designing+Lead+%40+GfG+Campus+Body%2C+RISU;Founder+of+I-Code;Building+with+Code%2C+Design+%26+AI" alt="Typing animation" />
@@ -21,23 +21,37 @@
 <img src="https://img.shields.io/github/followers/iamparrish?label=FOLLOWERS&style=for-the-badge&color=4B6BFF&labelColor=000000" alt="Followers" />
 <img src="https://img.shields.io/badge/OPEN_TO_WORK-2EE59D?style=for-the-badge" alt="Open to work" />
 
+<br/>
+
+**[About](#-about) · [Experience](#-experience) · [Skills](#-skills) · [Projects](#-projects) · [Achievements](#-achievements) · [Connect](#-connect)**
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<a name="-about"></a>
+
+<img src="./assets/h-about.svg" height="48" alt="About Me" />
 
 I'm drawn to the space where **technology and creativity** meet, whether that's designing a visual, building for the web or experimenting with AI tools.
 
-- 🎓 Pursuing a **BCA in Artificial Intelligence & Machine Learning** in Bhilai, India
-- 🔭 Improving my design and tech skills through meaningful projects
-- 🤖 Exploring where **AI fits into the creative process**
-- 🤝 Open to **collaborations, internships and projects**
-- 💬 Ask me about **Frontend, UI/UX, Graphic Design, Python and tech events**
+```python
+class ParrishTarak:
+    studying  = "BCA in AI & Machine Learning"
+    based_in  = "Bhilai, India"
+    roles     = ["College Ambassador @ Techfest, IIT Bombay",
+                 "Graphic Designing Lead @ GfG Campus Body, RISU"]
+    exploring = "where AI fits into the creative process"
+    open_to   = ["collaborations", "internships", "projects"]
+```
+
+💬 Ask me about **Frontend, UI/UX, Graphic Design, Python and tech events**.
 
 ---
 
-## 🚀 Experience
+<a name="-experience"></a>
+
+<img src="./assets/h-experience.svg" height="48" alt="Experience" />
 
 ### 🟢 Now
 
@@ -90,7 +104,9 @@ I'm drawn to the space where **technology and creativity** meet, whether that's 
 
 ---
 
-## 🛠️ Tech Arsenal
+<a name="-skills"></a>
+
+<img src="./assets/h-skills.svg" height="48" alt="Tech Arsenal" />
 
 <div align="center">
 
@@ -134,19 +150,32 @@ I'm drawn to the space where **technology and creativity** meet, whether that's 
 
 ---
 
-## 🎮 Featured Projects
+<a name="-projects"></a>
+
+<img src="./assets/h-projects.svg" height="48" alt="Featured Projects" />
 
 ### 🕹️ Web Games
 
-| Project | Play | Code |
-|:--|:--:|:--:|
-| 🩸 **Blood Thirst** | [▶ Live](https://iamparrish.github.io/Blood-Thirst-Game/) | [Repo](https://github.com/iamparrish/Blood-Thirst-Game) |
-| 🐾 **Mole and Hole** | [▶ Live](https://iamparrish.github.io/Mole-And-Hole-Game/) | [Repo](https://github.com/iamparrish/Mole-And-Hole-Game) |
-| 🔡 **Kill The Words** | [▶ Live](https://iamparrish.github.io/Kill-The-Words/) | [Repo](https://github.com/iamparrish/Kill-The-Words) |
-| 🏎️ **Dash Car** | [▶ Live](https://iamparrish.github.io/Dash-Car-Game/) | [Repo](https://github.com/iamparrish/Dash-Car-Game) |
-| 🧊 **3x3 Rubik's Cube** | [▶ Live](https://iamparrish.github.io/3x3-Rubiks-Cube/) | [Repo](https://github.com/iamparrish/3x3-Rubiks-Cube) |
-| 🦕 **Dino Night Runner** | [▶ Live](https://iamparrish.github.io/Dino-Night-Runner/) | [Repo](https://github.com/iamparrish/Dino-Night-Runner) |
-| 🐦 **Golden Wing Flat** | [▶ Live](https://iamparrish.github.io/Golden-Wing-Flat/) | [Repo](https://github.com/iamparrish/Golden-Wing-Flat) |
+<sub>Click a card to play.</sub>
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://iamparrish.github.io/Blood-Thirst-Game/"><img src="./assets/game-blood.svg" width="100%" alt="Play Blood Thirst Game" /></a><br/><a href="https://iamparrish.github.io/Blood-Thirst-Game/"><b>▶ Play now</b></a> &nbsp;•&nbsp; <a href="https://github.com/iamparrish/Blood-Thirst-Game">Source code</a></td>
+<td align="center" width="50%"><a href="https://iamparrish.github.io/Mole-And-Hole-Game/"><img src="./assets/game-mole.svg" width="100%" alt="Play Mole And Hole Game" /></a><br/><a href="https://iamparrish.github.io/Mole-And-Hole-Game/"><b>▶ Play now</b></a> &nbsp;•&nbsp; <a href="https://github.com/iamparrish/Mole-And-Hole-Game">Source code</a></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://iamparrish.github.io/Kill-The-Words/"><img src="./assets/game-words.svg" width="100%" alt="Play Kill The Words" /></a><br/><a href="https://iamparrish.github.io/Kill-The-Words/"><b>▶ Play now</b></a> &nbsp;•&nbsp; <a href="https://github.com/iamparrish/Kill-The-Words">Source code</a></td>
+<td align="center" width="50%"><a href="https://iamparrish.github.io/Dash-Car-Game/"><img src="./assets/game-car.svg" width="100%" alt="Play Dash Car Game" /></a><br/><a href="https://iamparrish.github.io/Dash-Car-Game/"><b>▶ Play now</b></a> &nbsp;•&nbsp; <a href="https://github.com/iamparrish/Dash-Car-Game">Source code</a></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://iamparrish.github.io/3x3-Rubiks-Cube/"><img src="./assets/game-cube.svg" width="100%" alt="Play 3x3 Rubiks Cube" /></a><br/><a href="https://iamparrish.github.io/3x3-Rubiks-Cube/"><b>▶ Play now</b></a> &nbsp;•&nbsp; <a href="https://github.com/iamparrish/3x3-Rubiks-Cube">Source code</a></td>
+<td align="center" width="50%"><a href="https://iamparrish.github.io/Dino-Night-Runner/"><img src="./assets/game-dino.svg" width="100%" alt="Play Dino Night Runner" /></a><br/><a href="https://iamparrish.github.io/Dino-Night-Runner/"><b>▶ Play now</b></a> &nbsp;•&nbsp; <a href="https://github.com/iamparrish/Dino-Night-Runner">Source code</a></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="https://iamparrish.github.io/Golden-Wing-Flat/"><img src="./assets/game-wing.svg" width="100%" alt="Play Golden Wing Flat" /></a><br/><a href="https://iamparrish.github.io/Golden-Wing-Flat/"><b>▶ Play now</b></a> &nbsp;•&nbsp; <a href="https://github.com/iamparrish/Golden-Wing-Flat">Source code</a></td>
+<td align="center"><b>🚧 More coming soon</b><br/><a href="https://github.com/iamparrish?tab=repositories">See all my repositories</a></td>
+</tr>
+</table>
 
 <details>
 <summary><b>🐍 Python Projects</b></summary>
@@ -173,7 +202,9 @@ I'm drawn to the space where **technology and creativity** meet, whether that's 
 
 ---
 
-## 🏅 Certifications & Achievements
+<a name="-achievements"></a>
+
+<img src="./assets/h-certs.svg" height="48" alt="Certifications & Achievements" />
 
 - 🐍 **Python for Data Science**, IBM (2026)
 - 🤖 **5-Day AI Agents Intensive**, Kaggle with Google (2025)
@@ -192,7 +223,9 @@ I'm drawn to the space where **technology and creativity** meet, whether that's 
 
 ---
 
-## 📊 GitHub Statistics
+<a name="-stats"></a>
+
+<img src="./assets/h-stats.svg" height="48" alt="GitHub Statistics" />
 
 <div align="center">
 
@@ -209,7 +242,9 @@ I'm drawn to the space where **technology and creativity** meet, whether that's 
 
 ---
 
-## 📬 Let's Connect
+<a name="-connect"></a>
+
+<img src="./assets/h-connect.svg" height="48" alt="Let's Connect" />
 
 <div align="center">
 
