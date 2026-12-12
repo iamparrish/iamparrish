@@ -6,14 +6,14 @@
 <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=20&pause=1000&color=FF5FA2&center=true&vCenter=true&width=700&lines=BCA+(AI+%26+ML)+Student;College+Ambassador+%40+Techfest%2C+IIT+Bombay;Graphic+Designing+Lead+%40+GfG+Campus+Body%2C+RISU;Founder+of+I-Code;Building+with+Code%2C+Design+%26+AI" alt="Typing animation" />
 </a>
 
-<br/><br/>
+<br/>
 
 <a href="https://parrishtarak.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FFD60A?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/parrish-tarak-6793b6312/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/iamparrish_7/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://x.com/ParrishTarak"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://www.threads.com/@iamparrish_7"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads" /></a>
-<a href="https://www.facebook.com/iamparrish/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+<a href="https://www.facebook.com/profile.php?id=61554849761270"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
 
 <br/>
 
@@ -26,8 +26,6 @@
 **[About](#-about) · [Experience](#-experience) · [Skills](#-skills) · [Projects](#-projects) · [Achievements](#-achievements) · [Connect](#-connect)**
 
 </div>
-
----
 
 <a name="-about"></a>
 
@@ -47,8 +45,6 @@ class ParrishTarak:
 
 💬 Ask me about **Frontend, UI/UX, Graphic Design, Python and tech events**.
 
----
-
 <a name="-experience"></a>
 
 <img src="./assets/h-experience.svg" height="48" alt="Experience" />
@@ -64,7 +60,6 @@ class ParrishTarak:
 
 <details>
 <summary><b>💻 Coder's Club: Member → Vice President → President → Mentor</b> (Jul 2022 – Mar 2026)</summary>
-<br/>
 
 - Upgraded Edubuntu systems and fixed failing hardware across **5 computer labs**
 - Introduced the **I-Code (Codefest)** coding competition
@@ -76,7 +71,6 @@ class ParrishTarak:
 
 <details>
 <summary><b>⚡ XPLORA Tech Fest: Volunteer → Event Head → Co-Event Head</b> (Nov 2022 – Nov 2025)</summary>
-<br/>
 
 - Led **XPLORA 4.0** as Event Head, handling competition design, team coordination, outreach, sponsors and finances
 - Guided the next team of organisers as Co-Event Head for **XPLORA 5.0**
@@ -86,7 +80,6 @@ class ParrishTarak:
 
 <details>
 <summary><b>🏁 I-Code: Founder & Event Head</b> (Aug 2024 – Oct 2025)</summary>
-<br/>
 
 - Built a one-day code fest **from scratch**, open to students within and beyond my school
 - Four events: **Web Dev, Game Dev, App Dev and Multimedia**
@@ -95,14 +88,11 @@ class ParrishTarak:
 
 <details>
 <summary><b>🎬 Paintlings: Video Editor</b> (Jul 2025 – Dec 2025)</summary>
-<br/>
 
 - Edited reels, highlights and promotional videos for a creative community of students and teen artists
 - Turned artworks and ideas into story-driven content for challenges and showcases
 
 </details>
-
----
 
 <a name="-skills"></a>
 
@@ -148,8 +138,6 @@ class ParrishTarak:
 
 </div>
 
----
-
 <a name="-projects"></a>
 
 <img src="./assets/h-projects.svg" height="48" alt="Featured Projects" />
@@ -179,7 +167,6 @@ class ParrishTarak:
 
 <details>
 <summary><b>🐍 Python Projects</b></summary>
-<br/>
 
 | Project | About | Code |
 |:--|:--|:--:|
@@ -192,15 +179,12 @@ class ParrishTarak:
 
 <details>
 <summary><b>📱 Android Apps (MIT App Inventor)</b></summary>
-<br/>
 
 🎯 2048 • 🤖 AI Chat Bot • 🧮 Calculator • 📷 Camera • 🎨 Screen Colour Changing • ❌ Tic Tac Toe
 
 **[⬇ Download the APKs from my portfolio](https://parrishtarak.vercel.app/projects.html)**
 
 </details>
-
----
 
 <a name="-achievements"></a>
 
@@ -221,8 +205,6 @@ class ParrishTarak:
 
 </div>
 
----
-
 <a name="-stats"></a>
 
 <img src="./assets/h-stats.svg" height="48" alt="GitHub Statistics" />
@@ -236,11 +218,7 @@ class ParrishTarak:
 
 <img width="70%" src="https://streak-stats.demolab.com?user=iamparrish&theme=radical&hide_border=true" alt="Contribution streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=iamparrish&bg_color=0d1117&color=ffd60a&line=ff5fa2&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
-
 </div>
-
----
 
 <a name="-connect"></a>
 
@@ -253,7 +231,7 @@ class ParrishTarak:
 <a href="https://forms.gle/r9XLeodgy5uSogdM9"><img src="https://img.shields.io/badge/SEND_ME_A_MESSAGE-FF5FA2?style=for-the-badge" height="42" alt="Send me a message" /></a>
 <a href="https://parrishtarak.vercel.app/contact.html"><img src="https://img.shields.io/badge/CONTACT_%26_RESUME-2EE59D?style=for-the-badge" height="42" alt="Contact and resume" /></a>
 
-<br/><br/>
+<br/>
 
 ⭐ *If you like my work, consider starring my repositories!*
 
