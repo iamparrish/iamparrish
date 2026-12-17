@@ -172,7 +172,6 @@ class ParrishTarak:
 | 🛡️ **ScamLens** | Browser-based cybersecurity tool that spots suspicious messages and unsafe URLs with explainable risk indicators | [Live](https://iamparrish.github.io/scamlens/) | [Repo](https://github.com/iamparrish/scamlens) |
 | 🧑‍💻 **DevCopilot** | Hybrid static + Gemini AI assistant for code review, security audits, debugging, test generation and a CI/CD ship verdict | [Live](https://iamparrish.github.io/devcopilot/) | [Repo](https://github.com/iamparrish/devcopilot) |
 | 🚑 **Dispatcher Panel** | Mobile-first, bilingual (English / Hindi) emergency response platform for road crash victims across India | [Live](https://iamparrish.github.io/dispatcher-panel/) | [Repo](https://github.com/iamparrish/dispatcher-panel) |
-| 🎨 **Dhara Portfolio** | Personal portfolio website built with HTML, CSS and JavaScript | [Live](https://iamparrish.github.io/dhara-portfolio/) | [Repo](https://github.com/iamparrish/dhara-portfolio) |
 
 <details>
 <summary><b>🐍 Python Projects</b></summary>
