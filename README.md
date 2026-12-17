@@ -224,7 +224,7 @@ class ParrishTarak:
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamparrish&theme=radical" alt="GitHub stats" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamparrish&theme=radical" alt="Repositories per language" />
 
-<img width="70%" src="./profile/streak.svg" alt="Contribution streak" />
+<img width="70%" src="https://streak-stats.demolab.com/?user=iamparrish&theme=radical&hide_border=true&disable_animations=true&v=1" alt="Contribution streak" />
 
 </div>
 
